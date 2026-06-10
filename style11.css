@@ -1,0 +1,52 @@
+:root { --gold: #d4af37; --dark: #120a07; --brown: #3d1f14; }
+.chocolate-bg { background: var(--dark); color: #fff; font-family: 'Poppins', sans-serif; }
+.glass-nav { display: flex; justify-content: space-between; padding: 20px 8%; background: rgba(0,0,0,0.9); position: sticky; top: 0; z-index: 100; }
+.logo span { color: var(--gold); }
+.menu-container { padding: 50px 8%; text-align: center; }
+.title span { color: var(--gold); }
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+.video-card { background: var(--brown); border-radius: 20px; overflow: hidden; border: 1px solid rgba(212,175,55,0.2); transition: 0.4s; }
+.video-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+.video-box { position: relative; aspect-ratio: 9/16; }
+video { width: 100%; height: 100%; object-fit: cover; }
+.video-actions { position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; gap: 15px; opacity: 0; background: rgba(0,0,0,0.3); transition: 0.3s; }
+.video-card:hover .video-actions { opacity: 1; }
+.video-actions button { background: var(--gold); border: none; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; color: var(--dark); }
+.info { padding: 20px; }
+.info h3 { color: var(--gold); margin-bottom: 5px; }
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo { font-size: 24px; font-weight: bold; }
+.logo span { color: #ff4757; }
+
+.nav-links { list-style: none; display: flex; align-items: center; }
+.nav-links li { margin-left: 30px; }
+.nav-links a { text-decoration: none; color: #333; font-weight: 500; }
+
+.btn-order {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+

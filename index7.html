@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"href="style7.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Quick<span>Bite</span></div>
+            <ul class="nav-links">
+                
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html">Menu</a></li>
+                <li><a href="index3.html">About</a></li>
+                <li><a href="index1.html">Watch Story</a></li>
+                <li><A href="index4.html"><button class="btn-order">Order Now</button></A></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h3>Your Order</h3>
+        <button id="close-cart">&times;</button>
+    </div>
+    
+    <div id="cart-items-container">
+        <p class="empty-msg">Your cart is empty 🍔</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cart-total-amount">$0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+<div class="floating-cart" id="open-cart">
+    <span>🛒</span>
+    <span id="cart-count">0</span>
+</div>
+<script src="script7.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"href="style4.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Quick<span>Bite</span></div>
+            <ul class="nav-links">
+                
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html">Menu</a></li>
+                <li><a href="index3.html">About</a></li>
+                <li><a href="index1.html">Watch Story</a></li>
+                <li><A href="index4.html"><button class="btn-order">Order Now</button></A></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="order-section" id="order">
+    <div class="order-container">
+        <div class="order-form-box">
+            <h2>Complete Your Order</h2>
+            <form id="food-order-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Delivery Address" required>
+                
+                <div class="payment-methods">
+                    <p>Payment Method:</p>
+                    <label><input type="radio" name="pay" checked> Cash on Delivery</label>
+                    <label><input type="radio" name="pay"> Online Payment</label>
+                </div>
+                
+                <button type="submit" class="place-order-btn">Confirm Order</button>
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h3>Your Cart</h3>
+            <div class="cart-items">
+                <div class="cart-item">
+                    <span>1x Smoky BBQ Burger</span>
+                    <span>$14.00</span>
+                </div>
+                <div class="cart-item">
+                    <span>1x Margherita Pizza</span>
+                    <span>$16.50</span>
+                </div>
+            </div>
+            <hr>
+            <div class="total-row">
+                <span>Delivery Fee:</span>
+                <span>$2.00</span>
+            </div>
+            <div class="total-row grand-total">
+                <span>Total:</span>
+                <span>$32.50</span>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="script4.js"></script>
+</body>
+</html>

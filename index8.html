@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"href="style8.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Quick<span>Bite</span></div>
+            <ul class="nav-links">
+                
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html">Menu</a></li>
+                <li><a href="index3.html">About</a></li>
+                <li><a href="index1.html">Watch Story</a></li>
+                <li><A href="index4.html"><button class="btn-order">Order Now</button></A></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="order-sidebar" class="order-sidebar">
+    <div class="order-header">
+        <h3>My Order</h3>
+        <button id="close-order" class="close-btn">&times;</button>
+    </div>
+
+    <div id="order-items-list">
+        <div class="empty-state">
+            <p>Your tray is empty. <br> Add some delicious food!</p>
+        </div>
+    </div>
+
+    <div class="order-footer">
+        <div class="total-calc">
+            <span>Subtotal:</span>
+            <span id="order-total">$0.00</span>
+        </div>
+        <button class="checkout-now-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+<div class="order-badge" id="view-order">
+    <span class="icon">🥡</span>
+    <span id="item-count">0</span>
+</div>
+<script src="script8.js"></script>
+</body>
+</html>
